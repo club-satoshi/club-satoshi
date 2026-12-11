@@ -1,7 +1,12 @@
 {
-  "received_sats": 5347,
-  "balance_sats": 5347,
+  "received_sats": 5387,
+  "balance_sats": 5387,
   "donaciones": [
+    {
+      "id": "c12c6b50dd66",
+      "sats": 40,
+      "settled_at": "2026-12-11T02:59:06Z"
+    },
     {
       "id": "ca7fce7f4a9d",
       "sats": 500,
@@ -70,6 +75,6 @@
       "settled_at": "2026-11-09T15:58:34Z"
     }
   ],
-  "data_changed_at": "2026-12-08T07:39:52Z",
-  "checked_at": "2026-12-11T01:59:52Z"
+  "data_changed_at": "2026-12-11T18:04:50Z",
+  "checked_at": "2026-12-11T18:04:50Z"
 }
