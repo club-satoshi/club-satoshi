@@ -1,7 +1,13 @@
 {
-  "received_sats": 5387,
-  "balance_sats": 5387,
+  "received_sats": 7387,
+  "balance_sats": 7387,
   "donaciones": [
+    {
+      "id": "9e87b340c46c",
+      "sats": 2000,
+      "settled_at": "2026-12-12T21:28:32Z",
+      "mensaje": "Saludos desde MYTO"
+    },
     {
       "id": "c12c6b50dd66",
       "sats": 40,
@@ -75,6 +81,6 @@
       "settled_at": "2026-11-09T15:58:34Z"
     }
   ],
-  "data_changed_at": "2026-12-11T18:04:50Z",
-  "checked_at": "2026-12-12T09:29:10Z"
+  "data_changed_at": "2026-12-13T01:34:52Z",
+  "checked_at": "2026-12-13T01:34:52Z"
 }
